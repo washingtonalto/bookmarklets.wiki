@@ -1,1 +1,1 @@
-Welcome to the bookmarklets wiki!
+Welcome to the bookmarklets [test](javascript:alert("hello");)!
